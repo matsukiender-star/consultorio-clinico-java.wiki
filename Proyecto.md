@@ -1,5 +1,9 @@
 # Proyecto
 
+## Diagrama de Flujo
+
+![Diagrama de Flujo](https://raw.githubusercontent.com/matsukiender-star/consultorio-clinico-java/main/diagrama_flujo.png)
+
 ## Clases del sistema
 
 ### Main
